@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Friendship Bond Checker</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="Style.css"/>
+</head>
+
+
+<body>
+  <div class="container" id="intro">
+    <h1>Friendship Bond Checker</h1>
+    <input type="text" id="yourName" placeholder="Your Name" />
+    <input type="text" id="friendName" placeholder="Friend's Name" />
+    <select id="yourGender">
+      <option value="">Your Gender</option>
+      <option value="boy">Male</option>
+      <option value="girl">Female</option>
+    </select>
+    <select id="friendGender">
+      <option value="">Friend's Gender</option>
+      <option value="boy">Male</option>
+      <option value="girl">Female</option>
+    </select>
+    <button onclick="startTest()">Start</button>
+  </div>
+
+  <div class="container question-section" id="questionSection">
+    <h2 id="questionText">Question will appear here</h2>
+    <div id="options"></div>
+    <button class="small-right" onclick="nextQuestion()">Next ➡</button>
+    <button class="back-btn" onclick="goBack()">⬅ Back</button>
+  </div>
+
+  <div class="container result-section fade" id="resultSection">
+    <h2>Your Friendship Score:</h2>
+    <div class="emoji" id="emoji">🎉</div>
+    <h1 id="score">0%</h1>
+    <p id="resultMessage"></p>
+    <p id="tip"></p>
+    <button onclick="location.reload()">Restart</button>
+  </div>
+
+  <script src="Script.js"></script>
+  
+</body>
+</html>
